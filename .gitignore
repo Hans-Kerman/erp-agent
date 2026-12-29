@@ -1,0 +1,15 @@
+# Go build output
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# Local tooling
+.vscode/
+.idea/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
