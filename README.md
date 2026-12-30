@@ -24,4 +24,4 @@ go test ./...
 
 - `core/`：最小 Agent Loop 和状态机
 - `cmd/demo/`：可运行的控制流演示
-- `REQUIREMENTS.md`：项目需求和设计记录
+- `AGENTS.md`、`REQUIREMENTS.md`：本地开发文档，不随仓库提交
